@@ -22,7 +22,7 @@ function TaskPage(){
                 </div>
                 <div className="bg-slate-200 p-4 rounded-md">
                     <h2 className="text-xl font-bold text-slate-600">{title}</h2>
-                    <p className="text-slate-600">{description}</p>
+                    <p className="text-slate-600 whitespace-normal break-words text-justify">{description}</p>
                 </div>
 
             </div>
