@@ -1,4 +1,5 @@
 import { useState } from "react";
+import  Input  from "./Input";
 
 function AddTask({ onAddTaskSubmmit}) {
     const [title, setTitle] = useState("");
@@ -6,16 +7,17 @@ function AddTask({ onAddTaskSubmmit}) {
 
     return(
         <div className="space-y-4 p-6 bg-slate-200 rounded-md shadow flex flex-col">
-            <input 
+            
+            <Input 
                 type="text" placeholder="Digite o título da tarefa"
                 value={title}
                 onChange={(event) => setTitle(event.target.value)}
-                ></input>
-            <input 
+                />
+            <Input 
                 type="text" placeholder="Digite a descrição da tarefa"
                 value={description}
                 onChange={(event) => setDescription(event.target.value)}
-                ></input>
+                />
             <button 
                 onClick={() => {
                     if (!title.trim() || !description.trim()){
